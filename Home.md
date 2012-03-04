@@ -1,1 +1,1 @@
-Welcome to the Hax-Him wiki!
+Bem vindo!
